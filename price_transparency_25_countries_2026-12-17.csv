@@ -1,0 +1,42 @@
+group,name,websites_with_price,websites,share_percent,ci95_low,ci95_high,read
+all,All,331,1740,19.0,17,21,2026-12-17
+sector,Funeral directors,24,60,40.0,29,53,2026-12-17
+sector,Driving schools,23,60,38.3,27,51,2026-12-17
+sector,Opticians,21,60,35.0,24,48,2026-12-17
+sector,Aesthetic clinics,19,60,31.7,21,44,2026-12-17
+sector,Dentists,16,60,26.7,17,39,2026-12-17
+sector,Hearing care,15,60,25.0,16,37,2026-12-17
+sector,Movers,15,60,25.0,16,37,2026-12-17
+sector,Notaries,14,60,23.3,14,35,2026-12-17
+sector,Physiotherapists,14,60,23.3,14,35,2026-12-17
+sector,Doctors and medical centres,13,60,21.7,13,34,2026-12-17
+sector,Fertility clinics,12,60,20.0,12,32,2026-12-17
+sector,Nurseries,12,60,20.0,12,32,2026-12-17
+sector,Car repair,11,60,18.3,11,30,2026-12-17
+sector,Care homes,11,60,18.3,11,30,2026-12-17
+sector,Language schools,11,60,18.3,11,30,2026-12-17
+sector,Law firms,11,60,18.3,11,30,2026-12-17
+sector,Home care,10,60,16.7,9,28,2026-12-17
+sector,Pest control,10,60,16.7,9,28,2026-12-17
+sector,Plumbers and heating,10,60,16.7,9,28,2026-12-17
+sector,Psychologists and therapists,9,60,15.0,8,26,2026-12-17
+sector,Vets,9,60,15.0,8,26,2026-12-17
+sector,Estate agents (own fee),7,60,11.7,6,22,2026-12-17
+sector,Mortgage brokers,7,60,11.7,6,22,2026-12-17
+sector,Immigration advisers,6,60,10.0,5,20,2026-12-17
+sector,Medical labs and imaging,6,60,10.0,5,20,2026-12-17
+sector,Accountants,5,60,8.3,4,18,2026-12-17
+sector,Financial advisers,4,60,6.7,3,16,2026-12-17
+sector,Letting agents (own fee),4,60,6.7,3,16,2026-12-17
+sector,Electricians,2,60,3.3,1,11,2026-12-17
+country,Japan,32,87,36.8,27,47,2026-12-17
+country,United Kingdom,58,168,34.5,28,42,2026-12-17
+country,France,25,105,23.8,17,33,2026-12-17
+country,Canada,22,105,21.0,14,30,2026-12-17
+country,Australia,25,128,19.5,14,27,2026-12-17
+country,Germany,24,150,16.0,11,23,2026-12-17
+country,United States,34,220,15.5,11,21,2026-12-17
+country,Netherlands,10,80,12.5,7,22,2026-12-17
+country,Spain,10,109,9.2,5,16,2026-12-17
+country,Italy,9,101,8.9,5,16,2026-12-17
+country,India,5,123,4.1,2,9,2026-12-17
