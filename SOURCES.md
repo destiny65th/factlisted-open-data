@@ -9,7 +9,7 @@ Candidates were only a starting point. A business is listed only after its own w
 | INEGI DENUE (Mexico) | Candidate businesses in Mexico | INEGI free-use terms, with attribution |
 | Ofsted provider data (England) | Nursery candidates | Open Government Licence v3.0 |
 
-No data were copied from commercial directories or review sites. Countries where some candidates came from OpenStreetMap (Belgium, Romania, South Africa, UAE) are not in these files.
+No data were copied from commercial directories or review sites. The only lists whose candidates came from OpenStreetMap (letting agents in Gent and Leuven, Belgium; 10 businesses) are not in these files.
 
 ## Where the published facts came from
 - **Name, website, opening hours, languages, prices, company or licence numbers:** read from each business's own website on the date shown (`facts_read_on`, `price_read_on`, `price_source`).

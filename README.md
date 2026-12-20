@@ -10,7 +10,7 @@ Listing on Factlisted is free, and no business can pay to be listed or to move u
 |---|---|
 | `price_transparency_25_countries_2026-12-17.csv` | Main study: 1,740 randomly sampled local business websites in 25 countries; 331 (19%, 95% interval 17–21%) showed at least one price of their own. Read 17 December 2026. A lower bound. Country rows are given only for the 11 countries with at least 80 websites in this sample; the other 14 are in the total, and every country has its own 300-site figure in the country study. Report: https://factlisted.com/reports/local-business-price-transparency-2026/ |
 | `price_transparency_by_country_2026-12.csv` | Country study: 300 random local business websites per country in 28 countries, read 17–19 December 2026, with 95% intervals. Close figures may not differ in a meaningful way. |
-| `checked_businesses_europe_2026-12-20.csv`, `checked_businesses_rest_of_world_2026-12-20.csv` | 31,838 businesses shown on Factlisted's lists in 28 countries (up to 5 per city and sector): name, website, the Factlisted page that lists it, date the facts were read, the company or licence number the business states, and a published price where two independent readings agreed and a second visit confirmed it. |
+| `checked_businesses_europe_2026-12-20.csv`, `checked_businesses_rest_of_world_2026-12-20.csv` | 33,441 businesses shown on Factlisted's lists in 33 countries (up to 5 per city and sector): name, website, the Factlisted page that lists it, date the facts were read, the company or licence number the business states, and a published price where two independent readings agreed and a second visit confirmed it. |
 
 ## Column notes (checked businesses)
 
@@ -23,9 +23,9 @@ Listing on Factlisted is free, and no business can pay to be listed or to move u
 
 Phone numbers and postcodes are not included. Many listed businesses are sole traders, so their contact details stay on the Factlisted page (with its source and date) rather than in a bulk file. Opening hours, languages and other facts are also on the page.
 
-## Countries not in this file
+## What is left out for licence reasons
 
-Belgium, Romania, South Africa and the United Arab Emirates are left out for now. Some candidate businesses there were found through OpenStreetMap, whose licence (ODbL) does not allow republishing under CC BY. They will be added back once each row has been confirmed from the business's own website or an official register only. Their lists stay on factlisted.com.
+The letting-agent lists for Gent and Leuven (Belgium, 10 businesses) are not in this file: their candidates were first found through OpenStreetMap, whose licence (ODbL) does not allow republishing under CC BY. They stay on factlisted.com. Every other row was found through the sources in `SOURCES.md` and checked on the business's own website.
 
 ## Sources
 
