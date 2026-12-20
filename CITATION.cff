@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite them as below."
+title: "Factlisted open data: checked local businesses in 33 countries and local business price transparency"
+type: dataset
+authors:
+  - name: "Factlisted (Roys Branded Bargain FZ-LLC)"
+    website: "https://factlisted.com/"
+    email: "press@factlisted.com"
+date-released: 2026-12-20
+version: "2026-12"
+license: CC-BY-4.0
+url: "https://factlisted.com/"
+repository: "https://github.com/destiny65th/factlisted-open-data"
+keywords:
+  - local businesses
+  - price transparency
+  - business directory
+  - open data
+abstract: "Checked facts about 33,451 local businesses in 33 countries (name, website, stated company or licence number, confirmed prices), and a study of 1,740 random local business websites in 25 countries, of which 19% (95% interval 17-21%) showed a price of their own."
