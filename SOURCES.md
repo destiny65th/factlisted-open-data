@@ -6,11 +6,10 @@ Candidates were only a starting point. A business is listed only after its own w
 | Source | Used for | Licence |
 |---|---|---|
 | Overture Maps Foundation, Places theme | Candidate businesses in all 33 countries | CDLA Permissive 2.0 |
-| OpenStreetMap | A few candidate businesses in Belgium, Romania, South Africa and the UAE | ODbL 1.0, © OpenStreetMap contributors |
 | INEGI DENUE (Mexico) | Candidate businesses in Mexico | INEGI free-use terms, with attribution |
 | Ofsted provider data (England) | Nursery candidates | Open Government Licence v3.0 |
 
-No data were copied from commercial directories or review sites.
+No data were copied from commercial directories or review sites. Countries where some candidates came from OpenStreetMap (Belgium, Romania, South Africa, UAE) are not in these files.
 
 ## Where the published facts came from
 - **Name, website, opening hours, languages, prices, company or licence numbers:** read from each business's own website on the date shown (`facts_read_on`, `price_read_on`, `price_source`).
