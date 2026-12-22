@@ -49,3 +49,6 @@ Factlisted's own tables are licensed **CC BY 4.0** (see `LICENSE`). Please cite:
 Corrections, or a business that wants its entry removed: corrections@factlisted.com · Press: press@factlisted.com
 
 Published by Roys Branded Bargain FZ-LLC (RAKEZ, United Arab Emirates).
+
+## Correction, 22 December 2026
+The two checked-business files were corrected to match factlisted.com after the 22 December 2026 re-check: 7,684 rows of businesses that are no longer listed were removed (outside the city, wrong trade, same owner twice, or under two checked facts), 135 names were corrected to the name on the business's own site, 36 prices that were not prices were cleared, and one personal tax number was removed. File names are unchanged.
